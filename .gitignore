@@ -1,0 +1,17 @@
+*
+!/.gitignore
+!/README.md
+!/LICENSE
+!/claude-wrapped.zip
+!/SKILL.md
+!/scripts/
+!/scripts/collect.py
+!/scripts/build.py
+!/scripts/overview.py
+!/assets/
+!/assets/template.html
+!/assets/fonts/
+!/assets/fonts/*.ttf
+!/assets/fonts/*.woff2
+!/assets/fonts/*-OFL.txt
+!/preview.png
